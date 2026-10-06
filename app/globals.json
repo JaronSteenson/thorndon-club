@@ -12,9 +12,9 @@
     "presidentPhone": "02102495650",
     "siteNameShort": "Thorndon Club",
     "siteNameVeryLong": "Thorndon Tennis and Squash Club",
-    "squashCaptain": "Mya Dalton",
+    "squashCaptain": "Vic Moyle",
     "squashCaptainEmail": "squash@thorndonclub.co.nz",
-    "squashCaptainPhone": "0225307905",
+    "squashCaptainPhone": "0279514099",
     "squashTournamentCalendar": "https://www.squashnz.co.nz/events/",
     "tennisCaptain": "Tim Gudsell",
     "tennisCaptainEmail": "timgudsell@hotmail.com",
@@ -44,26 +44,26 @@
     "memberships": [
         {
             "type": "Unlimited",
-            "annual": "435",
-            "monthly": "45",
+            "annual": "455",
+            "monthly": "47",
             "notes": "Full membership access with tennis and/or squash affiliation."
         },
         {
             "type": "Midweek",
-            "annual": "265",
+            "annual": "275",
             "monthly": null,
             "notes": "9am to 5pm weekdays."
         },
         {
             "type": "Tertiary",
-            "annual": "265",
-            "monthly": "27",
+            "annual": "275",
+            "monthly": "28",
             "notes": "Full-time student, 25 years or younger."
         },
         {
             "type": "Casual monthly",
             "annual": null,
-            "monthly": "55",
+            "monthly": "58",
             "notes": "No minimum time commitment."
         },
         {
@@ -74,31 +74,31 @@
         },
         {
             "type": "Family",
-            "annual": "925",
-            "monthly": "85",
+            "annual": "970",
+            "monthly": "89",
             "notes": "2 Unlimited and up to 3 Junior Memberships."
         },
         {
             "type": "Junior",
-            "annual": "110",
+            "annual": "115",
             "monthly": null,
             "notes": "18 years or younger."
         },
         {
             "type": "Parent/Child",
-            "annual": "480",
-            "monthly": "50",
+            "annual": "500",
+            "monthly": "53",
             "notes": "1 Unlimited and 1 Junior Membership."
         },
         {
             "type": "Country",
-            "annual": "130",
+            "annual": "135",
             "monthly": null,
             "notes": "You need to provide proof of full affiliation at another squash or tennis club. Unable to book courts during peak times 4:30pm to 7:30pm."
         },
         {
             "type": "Corporate/Business",
-            "annual": "1400",
+            "annual": "1470",
             "monthly": null,
             "notes": "2 access cards provided to be shared."
         }
